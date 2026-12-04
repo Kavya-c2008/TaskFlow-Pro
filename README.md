@@ -51,7 +51,7 @@ TaskFlow-Pro/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TaskFlow-Pro.git
+git clone https://github.com/Kavya-c2008/TaskFlow-Pro.git
 ```
 
 2. Open the project folder.
